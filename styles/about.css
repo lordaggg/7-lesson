@@ -1,0 +1,19 @@
+.about-intro {
+    text-align: justify;
+}
+
+.about-image {
+    border-radius: var(--radius-primary);
+    width: 125px;
+    height: auto;
+}
+
+.image-left {
+    float: left;
+    margin-right: 10px;
+}
+
+.image-right {
+    float: right;
+    margin-left: 10px;
+}

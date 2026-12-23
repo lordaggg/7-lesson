@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    font-family: "Shantell Sans", cursive;
+    font-optical-sizing: auto;
+    font-style: normal;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-primary: #309648;
+    --color-primary_soft: #91C77A;
+    --color-bg: #C9D8A5;
+    --radius-primary: 8px;
+    --padding-primary: 10px;
+}
+
+body {
+    background-color: var(--color-bg);
+}
+
+header {
+    display: flex;
+    align-items: center;
+    background-image:  radial-gradient(circle farthest-side at 0% 50%, #309648 23.5%, transparent 0), radial-gradient(circle farthest-side at 0% 50%, #C9D8A5 24%, transparent 0), linear-gradient(#309648 14%, transparent 0, transparent 85%, #309648 0), linear-gradient(150deg, #309648 24%, #C9D8A5 0 26%, transparent 0 74%, #C9D8A5 0 76%, #309648 0), linear-gradient(30deg, #309648 24%, #C9D8A5 0 26%, transparent 0 74%, #C9D8A5 0 76%, #309648 0), linear-gradient(90deg, #C9D8A5 1.6%, #309648 0 98.4%, #C9D8A5 0);
+    background-position: 16px 23px, 14px 23px, 0 0, 0 0, 0 0, 0 0;
+    background-size: 30px 45px;
+    gap: 20px;
+    background-color: var(--color-primary);
+    padding: var(--padding-primary);
+    border-radius: 0 0 var(--radius-primary) var(--radius-primary);
+}
+
+main {
+    margin: 20px 20px 0px 20px;
+}
+
+.section-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--color-primary);
+    padding: var(--padding-primary);
+    border-radius: var(--radius-primary);
+    margin: 30px 0 ;
+}
+
+.section-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--color-primary);
+    border-radius: var(--radius-primary);
+    margin: 30px 0 ;
+}
+
+
+
+
+
+
