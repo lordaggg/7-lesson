@@ -9,18 +9,35 @@
     <link rel="stylesheet" href="styles/cards.css">
     <link rel="stylesheet" href="styles/table.css">
     <link rel="stylesheet" href="styles/text.css">
+    <link rel="stylesheet" href="styles/header.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-      <img src="images/turtle-logo.png" alt="логотип сайта" width="80" height="80">
-      <h1>Мир черепах</h1>
+      <div class="header__item section-row">
+        <img src="images/turtle-logo.png" alt="логотип сайта" width="80" height="80">
+        <h1>Мир черепах</h1>
+      </div>
+
+      <nav class="header__nav title-text">
+        <a href="#about-intro" class="nav-link title-text_adaptive">Главная</a> |
+        <a href="#cards-container" class="nav-link title-text_adaptive">Каталог</a> |
+        <a href="#table-wrap" class="nav-link title-text_adaptive">Справочник</a>
+      </nav>
+
     </header>
 
     <main>
-      <section class="section-column">
+
+      <nav class="section-row nav-mobile">
+        <a href="#about-intro" class="nav-link title-text_adaptive">Главная</a> |
+        <a href="#cards-container" class="nav-link title-text_adaptive">Каталог</a> |
+        <a href="#table-wrap" class="nav-link title-text_adaptive">Справочник</a>
+      </nav>
+
+      <section class="section-column" id="about-intro">
         <h3 class="title-text">О данном сайте</h3>
 
         <section class="about-intro">
@@ -40,7 +57,7 @@
 
       </section>
 
-      <div class="section-row cards-container">
+      <div id="cards-container" class="section-row cards-container">
         <div class="card-item">
           <img class="card-image" src="images/turtle-1.jpg" alt="красноухая черепаха" loading="lazy">
           <h2 class="title-text title-text_adaptive">Красноухая черепаха</h2>
@@ -77,7 +94,7 @@
         </div>
       </div>
 
-      <section class="section-column">
+      <section id="table-wrap" class="section-column">
         <h2 class="title-text title-text_adaptive">Сводные данные о видах черепах: биология и условия содержания</h2>
         <div class="table-wrap">
           <table>

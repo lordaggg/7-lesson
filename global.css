@@ -19,18 +19,6 @@ body {
     background-color: var(--color-bg);
 }
 
-header {
-    display: flex;
-    align-items: center;
-    background-image:  radial-gradient(circle farthest-side at 0% 50%, #309648 23.5%, transparent 0), radial-gradient(circle farthest-side at 0% 50%, #C9D8A5 24%, transparent 0), linear-gradient(#309648 14%, transparent 0, transparent 85%, #309648 0), linear-gradient(150deg, #309648 24%, #C9D8A5 0 26%, transparent 0 74%, #C9D8A5 0 76%, #309648 0), linear-gradient(30deg, #309648 24%, #C9D8A5 0 26%, transparent 0 74%, #C9D8A5 0 76%, #309648 0), linear-gradient(90deg, #C9D8A5 1.6%, #309648 0 98.4%, #C9D8A5 0);
-    background-position: 16px 23px, 14px 23px, 0 0, 0 0, 0 0, 0 0;
-    background-size: 30px 45px;
-    gap: 20px;
-    background-color: var(--color-primary);
-    padding: var(--padding-primary);
-    border-radius: 0 0 var(--radius-primary) var(--radius-primary);
-}
-
 main {
     margin: 20px 20px 0px 20px;
 }

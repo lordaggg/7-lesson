@@ -1,0 +1,74 @@
+header {
+    display: flex;
+    align-items: center;
+    background-image:  radial-gradient(circle farthest-side at 0% 50%, #309648 23.5%, transparent 0), radial-gradient(circle farthest-side at 0% 50%, #C9D8A5 24%, transparent 0), linear-gradient(#309648 14%, transparent 0, transparent 85%, #309648 0), linear-gradient(150deg, #309648 24%, #C9D8A5 0 26%, transparent 0 74%, #C9D8A5 0 76%, #309648 0), linear-gradient(30deg, #309648 24%, #C9D8A5 0 26%, transparent 0 74%, #C9D8A5 0 76%, #309648 0), linear-gradient(90deg, #C9D8A5 1.6%, #309648 0 98.4%, #C9D8A5 0);
+    background-position: 16px 23px, 14px 23px, 0 0, 0 0, 0 0, 0 0;
+    background-size: 30px 45px;
+    gap: 20px;
+    background-color: var(--color-primary);
+    padding: var(--padding-primary);
+    border-radius: 0 0 var(--radius-primary) var(--radius-primary);
+    justify-content: space-between;
+}
+
+.header__nav {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-mobile {
+    display: none;
+    background-color: var(--color-primary);
+
+}
+
+.header__item {
+    margin: 0;
+    background-color: transparent;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: inherit; 
+    transition: transform 0.5s ease;
+}
+
+.nav-link:hover {
+    
+    transform: scale(1.04);
+}
+
+
+@media (max-width: 1024px) {
+
+
+}
+
+@media (max-width: 768px) {
+
+    .header__nav {
+        display: none;
+    }
+
+    .nav-mobile {
+        display: flex;
+        justify-content: center;
+    }
+    
+}
+
+@media (max-width: 500px) {
+
+    .header__nav {
+        display: none;
+    }
+
+    .nav-mobile {
+        display: flex;
+        justify-content: center;
+    }
+
+}
+
